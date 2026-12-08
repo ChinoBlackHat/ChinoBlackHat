@@ -70,3 +70,19 @@ domains_of_execution:
 **`[ EOF // CODE • CAPITAL • SCIENCE ]`**
 
 </div>
+
+### 📊 `telemetry --contributions --year=2026`
+
+```text
+[ 2,847 CONTRIBUTIONS // ENCRYPTED REPOSITORIES ]
+
+Mon  ⬛ 🟨 🟩 🟩 ⬛ 🟩 🟪 🟩 ⬛ 🟩 🟩 🟩 🟪 🟩 🟨 🟩 🟩 🟪 ⬛ 🟩 🟩 🟪 🟩 🟩 🟩 🟪
+Tue  🟩 🟩 ⬛ 🟨 🟩 🟪 🟩 🟩 ⬛ 🟩 🟪 🟩 🟩 🟩 ⬛ 🟩 🟪 🟩 🟩 🟩 🟪 ⬛ 🟩 🟩 🟪 🟩
+Wed  🟨 🟩 🟩 🟪 ⬛ 🟩 🟩 🟪 🟩 🟩 🟩 ⬛ 🟨 🟩 🟪 🟩 🟩 🟩 🟪 ⬛ 🟩 🟩 🟪 🟩 🟩 🟪
+Thu  ⬛ 🟩 🟪 🟩 🟩 🟩 ⬛ 🟩 🟩 🟪 🟩 🟩 🟪 🟩 🟩 ⬛ 🟨 🟩 🟪 🟩 🟩 🟩 🟪 🟩 ⬛ 🟩
+Fri  🟩 🟪 🟩 🟩 🟪 🟩 🟩 🟩 🟪 ⬛ 🟩 🟪 🟩 🟩 🟩 🟪 🟩 🟩 🟪 🟩 ⬛ 🟩 🟪 🟩 🟩 🟪
+Sat  🟩 ⬛ 🟨 🟩 🟩 ⬛ 🟩 🟪 🟩 🟩 🟩 🟪 ⬛ 🟩 🟩 🟪 🟩 ⬛ 🟨 🟩 🟩 🟪 🟩 🟩 🟪 🟩
+Sun  ⬛ 🟩 🟩 ⬛ 🟨 🟩 🟪 🟩 ⬛ 🟩 🟩 🟩 🟪 🟩 🟩 ⬛ 🟩 🟪 🟩 🟩 🟩 🟪 ⬛ 🟩 🟩 🟪
+
+Less  ⬛ 🟨 🟩 🟪  More   |   Streak: 142 Days   |   Mode: Stealth & Capital
+```
